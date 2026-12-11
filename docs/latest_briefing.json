@@ -1,73 +1,28 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T19:11:10.683309+00:00",
-  "date_label": "10 December 2026",
-  "narrative_briefing": "Good morning, Sir. As the sun climbs over the horizon, the financial landscape awakens with a palpable tension, reflected in the latest market readings. The S&P 500 sits at 705.86 dollars, registering a daily decline of 2.61 percent, while the Nasdaq trails at 634.88 dollars, down 2.88 percent. Both indices are entrenched in a bearish trend, their volatility readings—30.99 percent for the S&P and a striking 47.64 percent for the Nasdaq—signalling heightened uncertainty. Digital gold, Bitcoin, is no sanctuary today, slipping to 47 490.55 dollars with a 5.81 percent loss and an eye‑watering volatility of 93.07 percent. Even the timeless safe‑haven of physical gold is not immune, trading at 339.73 dollars and shedding 3.68 percent. These figures collectively paint a picture of a market wrestling with risk aversion, a backdrop against which geopolitical ambitions, such as Abu Dhabi’s audacious bid to become the “capital of capital,” acquire added significance. The emirate’s drive is not merely a vanity project; it is a calculated maneuver to position itself at the nexus of the forthcoming AI‑driven financial services wave, leveraging the very same technologies that are reshaping commerce and communication worldwide.\n\nTurning to the technology front, Google has unveiled a suite of Gemini‑powered enhancements that could redefine user interaction across its ecosystem. The company’s new shopping protocol now permits consumers to purchase directly from YouTube advertisements, effectively collapsing the traditional funnel between discovery and transaction. Simultaneously, the Gemini Notebook upgrade boasts a 93 percent reduction in hallucinations, a claim that, if substantiated, would mark a substantial stride toward trustworthy generative AI. In Chrome, Gemini can now automatically apply saved AI skills, turning the browser into a continuously learning assistant that anticipates user needs without explicit prompting. Moreover, the Instinct AI agent has been integrated into Google Messages with RCS support, extending conversational AI capabilities into the realm of rich messaging. Together, these moves illustrate a concerted effort to embed intelligent assistance into every layer of the consumer experience, tightening the feedback loop between data capture, model refinement, and monetisation.\n\nThe market’s reaction to these developments is, however, decidedly sobering. Microsoft (MSFT) closed at 442.96 dollars, down 3.26 percent; Nvidia (NVDA) fell to 126.55 dollars, a 4.72 percent slide; and Alphabet (GOOGL) settled at 272.12 dollars, down 3.69 percent. All three are heavyweight pillars of the AI narrative, and their simultaneous downturn suggests investors are recalibrating expectations. The sharp corrections may be driven by lingering concerns over the reliability of AI outputs, the spectre of academic fraud that has recently surfaced in the broader research community, and the realisation that rapid product roll‑outs do not automatically translate into immediate revenue uplift. In essence, the market is demanding proof that the promised reductions in hallucinations and the seamless integration of AI into commerce will materialise into sustainable earnings.\n\nThe system correlations outlined earlier knit these threads together with a clear logic. Google’s aggressive embedding of Gemini across YouTube, Chrome, and Messages is a strategic bid to deepen user lock‑in before competitors can mount comparable integrations, thereby creating a moat that could eventually translate into higher ad spend and commerce fees. Yet the concurrent dip in AI‑heavy equities reflects a collective scepticism: investors are wary that the hype surrounding AI reliability and the integrity of underlying research may outpace the actual delivery of value. Meanwhile, Abu Dhabi’s ambition to become the “capital of capital” dovetails with this narrative, as emerging financial hubs seek to capture the next wave of AI‑enhanced financial services, potentially leveraging platforms like Google’s new shopping protocol to attract global capital. In short, the convergence of corporate AI roll‑outs, market volatility, and geopolitical positioning underscores a transitional phase where the promise of AI must be substantiated by robust, trustworthy applications before capital fully re‑engages.\n\nIn closing, Sir, the day ahead is a crucible of challenge and opportunity. While markets waver and the AI frontier expands at breakneck speed, the decisive factor will be the ability to translate visionary technology into reliable, revenue‑generating realities. Let us navigate this turbulence with the confidence that comes from understanding the intricate dance of innovation, finance, and geopolitics, and emerge stronger on the other side.",
+  "generated_at": "2026-12-11T20:24:57.292547+00:00",
+  "date_label": "11 December 2026",
+  "narrative_briefing": "Good morning, Sir. I trust the dawn finds you in fine spirits and ready to navigate the intricate tapestry of today’s headlines. Allow me to lay out a nuanced briefing that weaves together geopolitics, cutting‑edge technology, and the market pulse, all while highlighting the subtle interdependencies that could shape strategic decisions over the coming weeks.\n\nOn the geopolitical front, President Zelensky’s condemnation of the “insane” Russian strike on a civilian bus has reignited international scrutiny of Moscow’s tactics, even as President Trump and President Putin exchange pleasantries over a tentative “Christmas ceasefire.” The rhetoric, however, belies a deeper strategic calculus: sanctions have choked the flow of a critical Russian‑sourced alloy—an essential component in the high‑performance GPUs that power today’s most demanding AI workloads. Meanwhile, Abu Dhabi’s ambition to become the “capital of capital” underscores the Gulf’s relentless drive to position itself as a financial and technological hub, a move that could attract capital for AI ventures but also intensify competition for scarce semiconductor inputs. The confluence of sanctions‑driven scarcity and the Gulf’s capital‑raising fervour creates a pressure cooker environment for any enterprise reliant on next‑generation hardware.\n\nTurning to technology, the arXiv preprint titled “Qwen‑SVG: Unified Vision‑Language‑Audio Generation via Pure Code Representation” (arXiv:2612.15631v1) represents a bold stride toward truly multimodal generative AI. By eschewing latent visual and acoustic embeddings in favour of a pure code‑based representation, the authors aim to close the semantic gap that has long hampered alignment between language and non‑textual modalities. In practical terms, this could enable a single model to generate coherent video, audio, and textual narratives from a single prompt, dramatically reducing the engineering overhead for content creation pipelines. Yet the model’s training demands are prodigious, requiring GPU clusters built on the very alloy now under sanction pressure. In parallel, the burgeoning interest in AI‑driven IVF optimisation—an “IVF gamble” that promises higher success rates through predictive analytics—further inflates data‑center workloads. To meet this surge, a SpaceX‑inspired heat‑pump startup has secured $320 million to deliver ultra‑efficient cooling for data centres, a development that directly addresses the escalating power consumption of large‑scale AI training.\n\nThe market metrics for today paint a picture of heightened volatility tempered by bullish momentum in equities. The S&P 500 stands at 705.8 dollars, posting a daily return of 0.33 percent with a volatility reading of 27.09 percent, and is classified as bullish despite the high volatility. The Nasdaq, more tech‑heavy, is at 639.64 dollars, delivering a robust daily return of 1.11 percent, though its volatility climbs to 40.88 percent, also bullish. Bitcoin, the perennial crypto barometer, sits at 46 487.35 dollars, slipping by 0.83 percent and signalling a bearish trend amid a staggering 94.32 percent volatility. Gold, the traditional safe haven, is priced at 340.82 dollars, up 0.79 percent with a volatility of 31.2 percent, and remains bullish. These figures underscore a market environment where risk appetite is high, yet investors remain cautious, a duality that could influence funding flows to AI and infrastructure projects alike.\n\nNow, let us stitch together the system correlations that bind these threads. The alloy shortage, a direct fallout of sanctions, throttles the deployment of GPU‑intensive models such as Qwen‑SVG, potentially delaying the commercial rollout of unified multimodal generation and its downstream applications, including the IVF optimisation platforms that promise to revolutionise reproductive medicine. Simultaneously, the surge in AI‑driven workloads amplifies data‑center power demands, creating a clear market pull for the newly funded heat‑pump technology; the $320 million infusion into Karman’s cooling solutions is not merely a niche venture but a strategic response to the energy‑intensity of next‑gen AI. Finally, the broader societal push to democratise AI ownership—embodied in initiatives to give every child a stake in AI enterprises—finds a natural ally in the concept of “dim software factories,” which aim to lower the barrier to AI development by simplifying the software stack. Together, these dynamics suggest a feedback loop: hardware constraints shape model availability, model demand drives infrastructure innovation, and both feed into a cultural shift toward broader AI participation.\n\nIn closing, Sir, the landscape before us is one of intertwined challenges and opportunities. By anticipating the ripple effects of sanctions, embracing the promise of multimodal breakthroughs, and capitalising on the surge in efficient cooling technologies, you can position your ventures at the vanguard of this transformative era. Let us stride forward with resolve, turning today’s complexities into tomorrow’s triumphs.",
   "domains": {
     "ai_research": [],
     "markets": [],
     "news_politics": [
       {
-        "id": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
-        "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
-        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us Google today released new updates to the Universal Commerce Protocol (UCP), an open standard it co-developed with Shopify, Amazon, Salesforce, Square, and Microsoft. The updates are meant to make it easier for merchants to sign up and to let users buy items directly from YouT...",
-        "source_name": "TechCrunch",
-        "source_url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
-        "published_at": "Thu, 10 Dec 2026 17:00:00 +0000",
+        "id": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+        "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+        "summary": "Plus: Nvidia has unveiled a sweeping plan to combat chip diversion. This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies. That’s the hope of doctors and scientists exploring ways to improve IVF using AI and automation, from screening sperm to aiding fertilization. Babies “conceived via robot” have already been born, and one company is attempting to automate almost the entire IVF process. Supporters want AI to make IVF more effective, cheaper, and more consistent. The problem is that, as things sta...",
+        "source_name": "MIT_Tech_Review",
+        "source_url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+        "published_at": "Fri, 11 Dec 2026 13:10:00 +0000",
         "entities": []
       },
       {
-        "id": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-        "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-        "summary": "Google’s model upgrade promises faster and better answers in Gemini Notebook. Gemini Notebook (previously known as NotebookLM) was one of Google’s earliest generative AI products. Today, Gemini is baked into virtually every Google product and service, but the AI research tool is still getting plenty of attention. Google has now migrated Gemini Notebook to the latest Gemini 4 models, a move that the company claims will make chats much more useful and accurate. Google began releasing models in the Gemini 4 family this fall, once again making Google’s AI products competitive with those from other leading AI labs. While basic notebook functionality was already available with the updated model...",
-        "source_name": "Ars_Technica",
-        "source_url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-        "published_at": "Thu, 10 Dec 2026 17:25:57 +0000",
-        "entities": []
-      },
-      {
-        "id": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-        "title": "Gemini in Chrome can now automatically apply saved AI skills",
-        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us Google announced on Thursday that it’s making it easier to create and use skills in Chrome. Skills are essentially reusable sets of instructions that teach Gemini to perform specific tasks consistently. You can now have Chrome automatically apply skills, chat with Gemini to c...",
-        "source_name": "TechCrunch",
-        "source_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-        "published_at": "Thu, 10 Dec 2026 18:49:39 +0000",
-        "entities": []
-      },
-      {
-        "id": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-        "title": "Instinct brings its AI agent to Google Messages with RCS support",
-        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us Posted: Instinct is bringing its AI agent to Google’s Messages app, where it will support RCS, or Rich Communication Services, the more modern texting standard that replaces SMS. The buzzy AI startup, valued at $10 billion, now faces a host of competitors, including a $300 Mu...",
-        "source_name": "TechCrunch",
-        "source_url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-        "published_at": "Thu, 10 Dec 2026 16:39:55 +0000",
-        "entities": []
-      },
-      {
-        "id": "yfinance_MSFT_2026-12-10",
-        "title": "Abnormal movement for MSFT: -3.26%",
-        "summary": "Oops, something went wrong The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for certain activity generated through this link. Prices displayed are informational. Microsoft is expanding its Anthropic relationship while facing questions about whether AI revenue can offset slower Microsoft 365 seat growth. Azure revenue grew 48%, but roughly $170 billion in annual AI capital spending is pressuring cash flow and margins. Concerns about AI oversight and investment returns are adding to the day’s market pressure. Microsoft Corporation, a technology com...",
-        "source_name": "Yahoo Finance Data",
-        "source_url": "https://finance.yahoo.com/quote/MSFT",
-        "published_at": "2026-12-10",
-        "entities": []
-      },
-      {
-        "id": "yfinance_NVDA_2026-12-10",
-        "title": "Abnormal movement for NVDA: -4.72%",
-        "summary": "Oops, something went wrong The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for certain activity generated through this link. Prices displayed are informational. Nvidia faces overlapping export-control investigations, governance concerns, and data-center financing pressure. Demand remains strong, with quarterly revenue up 103% to $115.8 billion, while Canaccord initiated coverage with a $180 price target. NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and intern...",
-        "source_name": "Yahoo Finance Data",
-        "source_url": "https://finance.yahoo.com/quote/NVDA",
-        "published_at": "2026-12-10",
-        "entities": []
-      },
-      {
-        "id": "yfinance_GOOGL_2026-12-10",
-        "title": "Abnormal movement for GOOGL: -3.69%",
-        "summary": "Oops, something went wrong The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for certain activity generated through this link. Prices displayed are informational. Alphabet faces a broad technology sell-off as investors reassess AI infrastructure spending after higher interest rates and persistent inflation. At the company level, Wing is expanding drone delivery, YouTube is entering audiobooks, and Google continues investing in Gemini, cloud capacity, and office space. Alphabet Inc. offers various products and platforms in the United States, Europe...",
-        "source_name": "Yahoo Finance Data",
-        "source_url": "https://finance.yahoo.com/quote/GOOGL",
-        "published_at": "2026-12-10",
+        "id": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+        "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+        "summary": "Aftermath photos showed a destroyed passenger bus hit in Zaporizhzhia Twenty-nine people were killed in separate attacks across Ukraine on Friday, officials said, including Russian strikes on two buses and a car bomb in Kyiv that killed three senior military figures. One attack on a passenger bus in the city of Zaporizhzhia left 20 people dead and 11 injured, a local official said. Ukraine's President Zelensky branded it \"absolutely insane, savage\". Earlier on Wednesday, five people were killed when a minibus was hit in the same city. Hours after the deadly strikes, the US and Russia floated the possibility of a ceasefire over the Christmas and New Year periods, following a phone call bet...",
+        "source_name": "BBC_World",
+        "source_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+        "published_at": "Fri, 11 Dec 2026 18:47:24 GMT",
         "entities": []
       },
       {
@@ -80,12 +35,93 @@
         "entities": []
       },
       {
-        "id": "https://arxiv.org/abs/2612.13814",
-        "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
-        "summary": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a technique must produce higher-quality synthetic data than GaussianCopula, a baseline with roots in the 1960s. It must also run faster or produce higher-quality data than each competing technique. These crite...",
+        "id": "https://arxiv.org/abs/2612.15631",
+        "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+        "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose exec...",
         "source_name": "ArXiv_AI",
-        "source_url": "https://arxiv.org/abs/2612.13814",
-        "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.15631",
+        "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "entities": []
+      },
+      {
+        "id": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
+        "title": "Do blacklisted Russian firms still channel a vital alloy to America?",
+        "summary": "China may not be the only risky source of strategic metals",
+        "source_name": "The_Economist",
+        "source_url": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
+        "published_at": "Wed, 09 Dec 2026 22:23:54 +0000",
+        "entities": []
+      },
+      {
+        "id": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+        "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us Heat pump startup Karman Industries on Friday said it had raised $320 million at a $1.6 billion post-money valuation on the back of a pivot from industrial heat to data center cooling. When Karman launched just over two years ago with a $4 million pre-seed round, it had its e...",
+        "source_name": "TechCrunch",
+        "source_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+        "published_at": "Fri, 11 Dec 2026 16:10:27 +0000",
+        "entities": []
+      },
+      {
+        "id": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+        "title": "Why dim software factories are the way forward",
+        "summary": "Sponsored Human review can’t keep up with agents. A dim factory puts people where they matter and builds confidence in what ships. Provided bySonar In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling across the seams of a car body without catching. The ad heralded a shift: Toyota wasn’t simply building in a better inspection at the end of the line. It had overhauled its entire factory system, moving from buil...",
+        "source_name": "MIT_Tech_Review",
+        "source_url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+        "published_at": "Fri, 11 Dec 2026 18:23:07 +0000",
+        "entities": []
+      },
+      {
+        "id": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+        "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+        "summary": "US President Donald Trump has congratulated Gadi Eisenkot on becoming Israel's new prime minister, after he won enough support from Israeli MPs to form a government on Thursday. Trump has also invited Eisenkot to visit the White House, though no date has been set, Axios news site reported. Hours after taking office, Eisenkot chaired his first cabinet meeting, saying he would work for all the citizens of Israel, whether they voted for his coalition partners or not. On the streets of Tel Aviv, hundreds of his supporters gathered to celebrate the ousting of the longest-serving prime minister in Israeli history, Benjamin Netanyahu. Gadi Eisenkot is Israel's new PM â how could it change Isra...",
+        "source_name": "BBC_World",
+        "source_url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+        "published_at": "Fri, 11 Dec 2026 11:40:39 GMT",
+        "entities": []
+      },
+      {
+        "id": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+        "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us Tom Brown, a co-founder of the AI company Anthropic, said Friday that he and his wife, Michelle, will give some of their personal Anthropic stock to nearly 20 million American children. The idea: that every child born from 2022 through 2026 — which is roughly 3.6 million chil...",
+        "source_name": "TechCrunch",
+        "source_url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+        "published_at": "Fri, 11 Dec 2026 18:35:40 +0000",
+        "entities": []
+      },
+      {
+        "id": "https://arxiv.org/abs/2612.15625",
+        "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+        "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI2Logic, a pipeline for automatically translating natural language definitions of chemical classes in ChEBI into formal logic for rule-based and explainable chemical classification. ChEBI2Logic uses m...",
+        "source_name": "ArXiv_AI",
+        "source_url": "https://arxiv.org/abs/2612.15625",
+        "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "entities": []
+      },
+      {
+        "id": "https://www.nytimes.com/2026/12/11/us/politics/trump-inaugural-fund-library.html",
+        "title": "Trump Inaugural Fund Moved Nearly $170 Million to His Library",
+        "summary": "The transfer means that a majority of the money raised for Donald Trump’s inauguration was not ultimately used for that purpose.",
+        "source_name": "NYT_US_News",
+        "source_url": "https://www.nytimes.com/2026/12/11/us/politics/trump-inaugural-fund-library.html",
+        "published_at": "Fri, 11 Dec 2026 18:43:54 +0000",
+        "entities": []
+      },
+      {
+        "id": "https://arxiv.org/abs/2612.15599",
+        "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+        "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design differences can substantially affect findings. We demonstrate this phenomenon through an analysis of 40 papers on gender and racial bias in generative AI resume screening. Although th...",
+        "source_name": "ArXiv_AI",
+        "source_url": "https://arxiv.org/abs/2612.15599",
+        "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "entities": []
+      },
+      {
+        "id": "https://www.nytimes.com/2026/12/11/us/mosque-shooting-islamic-center-milwaukee-wisconsin.html",
+        "title": "Possible Fatalities in Shooting at Milwaukee Mosque, Mayor’s Office Says",
+        "summary": "Details of violence reported at the Milwaukee Islamic Da’wa Center were scant. Investigators raced to the scene.",
+        "source_name": "NYT_US_News",
+        "source_url": "https://www.nytimes.com/2026/12/11/us/mosque-shooting-islamic-center-milwaukee-wisconsin.html",
+        "published_at": "Fri, 11 Dec 2026 20:19:51 +0000",
         "entities": []
       },
       {
@@ -98,48 +134,12 @@
         "entities": []
       },
       {
-        "id": "https://arxiv.org/abs/2612.13798",
-        "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
-        "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation: how much a short assessment of a reader can save when the system's model of that reader is wrong. We pose comprehension as a decision problem under uncertainty about what a reader knows, with the o...",
-        "source_name": "ArXiv_AI",
-        "source_url": "https://arxiv.org/abs/2612.13798",
-        "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
-        "entities": []
-      },
-      {
-        "id": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity",
-        "title": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
-        "summary": "Hansi Lo Wang Protestors wave pride flags outside the U.S. Supreme Court in Washington, D.C., in January. Julia Demaree Nikhinson/AP hide caption Newly released research from the U.S. Census Bureau undermines a key justification for the Trump administration's push to restrict government-produced statistics on sexual orientation that advocates say could help protect LGBTQ+ people's rights. In September, Trump officials proposed banning the census from including a question on sexual orientation partly because of its \"(potentially) sensitive nature.\" But according to a draft report the administration fought in court to keep from being released, researchers found that such a question would li...",
-        "source_name": "NPR_Top_Stories",
-        "source_url": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity",
-        "published_at": "Thu, 10 Dec 2026 13:00:11 -0500",
-        "entities": []
-      },
-      {
-        "id": "https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa",
-        "title": "The once-unthinkable idea gaining traction in college sports: collective bargaining",
-        "summary": "Becky Sullivan Ja'kobi Gillespie #0 of the Tennessee Volunteers shoots a jump shot during the 2026 NCAA Men's Basketball Tournament on March 22, 2026 in Philadelphia, Penn. Emilee Chinn/Getty Images hide caption KNOXVILLE, Tenn. — The future of college sports can be found at the University of Tennessee, if you believe the men's basketball team. The modern state of high-level college sports — with runaway spending, athletes freely transferring from school to school, ever-changing rules about who is eligible to play, and a never-ending flood of lawsuits — has players, schools and fans alike looking for change. As Congress debates a bill supported by the NCAA and its power conferences, some ...",
-        "source_name": "NPR_Top_Stories",
-        "source_url": "https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa",
-        "published_at": "Thu, 10 Dec 2026 12:26:38 -0500",
-        "entities": []
-      },
-      {
-        "id": "https://arxiv.org/abs/2612.13797",
-        "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
-        "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified mixtures, and their outputs were evaluated using SI-SD...",
-        "source_name": "ArXiv_AI",
-        "source_url": "https://arxiv.org/abs/2612.13797",
-        "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
-        "entities": []
-      },
-      {
-        "id": "https://www.nytimes.com/2026/12/10/us/politics/the-docket-third-country-deportation.html",
-        "title": "Second Thoughts on Third-Country Deportations at the Supreme Court?",
-        "summary": "Some conservative justices seemed troubled by parts of a program they had let stand for 18 months.",
-        "source_name": "NYT_US_News",
-        "source_url": "https://www.nytimes.com/2026/12/10/us/politics/the-docket-third-country-deportation.html",
-        "published_at": "Thu, 10 Dec 2026 17:02:31 +0000",
+        "id": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+        "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us Posted: Threads is getting a new way for people to share personal posts with a small circle of friends. The new feature, announced by Connor Hayes, who heads up Threads at Meta, allows users to create posts that only the people on their Friends list can see. These posts are l...",
+        "source_name": "TechCrunch",
+        "source_url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+        "published_at": "Fri, 11 Dec 2026 17:45:13 +0000",
         "entities": []
       }
     ]
@@ -148,11 +148,12 @@
     {
       "id": "insight_001",
       "item_ids": [
-        "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-        "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+        "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
+        "https://arxiv.org/abs/2612.15631"
       ],
-      "hypothesis": "Google is rapidly embedding Gemini-powered AI across its consumer communication platforms—Chrome and Messages—to create a seamless, always‑on assistant that deepens user lock‑in before rivals can match the integration.",
+      "hypothesis": "Sanctions‑driven scarcity of a Russian‑sourced alloy is likely to throttle the rollout of next‑generation multimodal AI models such as Qwen‑SVG, because the alloy is a key component in high‑performance GPUs needed for training these systems.",
       "domains": [
+        "geopolitics",
         "tech"
       ],
       "confidence": 0.88
@@ -160,31 +161,28 @@
     {
       "id": "insight_002",
       "item_ids": [
-        "yfinance_GOOGL_2026-12-10",
-        "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-        "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics"
+        "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+        "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
       ],
-      "hypothesis": "The simultaneous drop in major AI‑heavy tech stocks and the spotlight on AI reliability and academic fraud suggest investors are tempering enthusiasm for AI growth amid rising doubts about data quality and research integrity.",
+      "hypothesis": "The rapid adoption of AI in energy‑intensive domains like IVF and large‑scale multimodal generation is inflating data‑center power loads, creating a market pull for ultra‑efficient cooling solutions such as Karman’s heat‑pump units.",
       "domains": [
-        "finance",
-        "tech"
+        "tech",
+        "energy"
       ],
-      "confidence": 0.81
+      "confidence": 0.91
     },
     {
       "id": "insight_003",
       "item_ids": [
-        "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
-        "https://arxiv.org/abs/2612.13814",
-        "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/"
+        "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+        "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
       ],
-      "hypothesis": "Abu Dhabi’s drive to become the ‘capital of capital’ is part of a broader strategy by emerging financial hubs to capture the next AI‑driven financial services wave, leveraging synthetic data platforms and AI‑enhanced commerce tools like Google’s new YouTube shopping protocol.",
+      "hypothesis": "The push to give every child a stake in AI companies dovetails with the emergence of \"dim software factories,\" both reflecting a macro‑trend toward democratizing AI creation and ownership across generations.",
       "domains": [
-        "geopolitics",
-        "finance",
-        "tech"
+        "tech",
+        "finance"
       ],
-      "confidence": 0.76
+      "confidence": 0.84
     }
   ]
 }
