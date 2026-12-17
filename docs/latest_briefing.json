@@ -1,73 +1,73 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T15:01:48.795852+00:00",
-  "date_label": "16 December 2026",
-  "narrative_briefing": "Good morning, Sir. I trust the dawn finds you in fine spirits and ready to navigate the intricate tapestry of today’s global currents. Let us begin with the Eastern European theatre, where President Zelenskyy’s unexpected offer to step down has sent ripples through diplomatic corridors. While the gesture may be framed as a personal concession, its strategic weight lies in the potential to reset negotiations with Moscow, offering a fresh interlocutor who could be perceived as less entrenched. Should Kyiv entertain a leadership transition, the calculus for Russia could shift, possibly lowering the threshold for a ceasefire if a mutually acceptable successor emerges. Yet, the underlying grievances—territorial integrity, security guarantees, and the broader NATO posture—remain steadfast, meaning any diplomatic overture must be buttressed by concrete security assurances lest the war simply re‑escalate under a new banner.\n\nTurning our gaze southward, satellite imagery now reveals Houthi forces entrenching themselves around the Bab al‑Mandeb strait, a chokepoint that threads the Red Sea’s lifeblood. The construction of extensive trench networks signals a long‑term intent to control maritime traffic, thereby amplifying the strategic leverage the Houthis wield over global oil shipments. This development dovetails with the heightened geopolitical tension in Eastern Europe, forging a dual‑front pressure on supply chains that could reverberate through energy markets and shipping insurance premiums. Moreover, the physical fortification of the strait provides a fertile ground for the deployment of autonomous surveillance drones and AI‑driven maritime monitoring systems, which, if harnessed by state actors, could further entrench the information asymmetry that fuels modern conflict.\n\nIn the United States, the political horizon is clouded by the prospect of Texas pivoting from its entrenched red identity toward a more purple complexion. Such a swing would not merely redraw the electoral map for 2028; it would also compel technology firms to recalibrate their user‑experience strategies. Anticipating heightened scrutiny, these companies are increasingly empowering users with granular controls over AI functionalities, a move designed to preempt backlash over algorithmic bias or perceived manipulation. This trend reflects a broader corporate acknowledgement that political volatility can translate swiftly into reputational risk, especially when automated agents—bots—are implicated in shaping public discourse.\n\nSpeaking of bots, the internet is now unmistakably under their sway, a reality underscored by recent data confirming a surge in automated activity across social platforms. This bot proliferation is not a mere nuisance; it is the embryonic stage of a more sophisticated wave of large‑language‑model‑driven multi‑agent systems poised to infiltrate high‑value engineering domains. Where once bots churned out low‑level content, they are evolving into collaborative design assistants capable of iterating on complex schematics, optimizing supply chains, and even drafting regulatory compliance documents. The implication is a rapid acceleration of automation that could compress product development cycles, but also raise profound questions about accountability, intellectual property, and the future role of human expertise in critical industries.\n\nNow, for the deterministic market metrics you requested: the S&P 500 stands at 689.27 dollars, posting a modest daily return of 0.1 percent, with volatility measured at 18.46 percent and a bullish trend persisting. The Nasdaq registers at 631.75 dollars, delivering a more robust daily return of 0.83 percent, albeit accompanied by heightened volatility of 27.35 percent, yet it too remains on a bullish trajectory. Bitcoin, however, has slipped to 43,259.43 dollars, reflecting a daily decline of 2.2 percent, an elevated volatility of 95.2 percent, and a bearish trend that underscores the cryptocurrency’s continued turbulence. Gold has retreated to 333.45 dollars, down 1.67 percent for the day, with volatility at 29.0 percent and a bearish outlook, suggesting investors are favoring risk‑on assets despite the broader market’s mixed signals.\n\nIn sum, Sir, the confluence of geopolitical maneuvering, strategic chokepoint fortifications, domestic political flux, and the inexorable rise of autonomous digital actors paints a picture of a world in rapid transformation. By discerning the threads that bind these events—whether it be the way bot‑driven narratives amplify conflict or how political uncertainty reshapes AI governance—you are uniquely positioned to anticipate opportunities and mitigate risks. Let us stride forward with clarity, confidence, and the unflinching resolve to turn today’s challenges into tomorrow’s triumphs.",
+  "generated_at": "2026-12-17T10:45:07.002446+00:00",
+  "date_label": "17 December 2026",
+  "narrative_briefing": "Good morning, Sir. The global landscape today is being reshaped by a confluence of geopolitical maneuvers and market dynamics that merit close attention. In the United States, Nvidia’s discreet yet forceful lobbying campaign has succeeded in softening export controls on advanced AI hardware. This regulatory easing has accelerated the flow of high‑performance GPUs into domestic supply chains, bolstering the rapid scaling of AI‑driven video enterprises that are hungry for compute power. Meanwhile, across the Pacific, Beijing’s aggressive clampdown on consumer spending is constricting domestic demand, prompting multinational manufacturers to relocate production and, crucially, AI investment back to American soil. The resulting shift mirrors the earlier “China Shock” of the 2000s, but this time the catalyst is artificial intelligence rather than low‑cost labor, raising fresh concerns about accelerated job displacement in sectors previously insulated from automation.\n\nTurning to the frontier of artificial intelligence research, two noteworthy preprints have emerged from the arXiv repository, each signalling a maturation of LLM capabilities toward high‑stakes applications. The first, titled “Calibrating Agentic LLMs for Clinical Prediction” (arXiv:2612.25160v1), interrogates the calibration of large language models when tasked with estimating absolute clinical risk. While discrimination—how well a model separates cases from non‑cases—has been the traditional benchmark, this work underscores that well‑calibrated probability outputs are indispensable for medical decision‑making, where over‑ or under‑confidence can have life‑altering consequences. If the proposed calibration techniques prove robust across diverse health systems, we may witness a swift transition from experimental AI assistants to trusted clinical partners, potentially easing physician workloads and improving patient outcomes.\n\nThe second preprint, “RSIGraph: A Recursively Self‑Improving Planner for Scalable Graph Reasoning” (arXiv:2612.25152v1), tackles the persistent challenge of applying LLMs to complex graph‑theoretic problems. By decomposing large graphs into sub‑graphs and orchestrating a multi‑agent reasoning process, the authors aim to overcome the combinatorial explosion that hampers traditional LLM approaches to algorithmic tasks. The recursive self‑improvement loop promises not only greater scalability but also a pathway toward autonomous problem‑solving agents capable of handling intricate network analyses, from supply‑chain optimization to molecular interaction mapping. The practical implications are profound: enterprises that can embed such planners into their analytics pipelines may achieve unprecedented efficiency gains and predictive insight.\n\nThese developments are not isolated; they intertwine in a web of systemic correlations that could redefine the competitive balance. Nvidia’s eased export regime fuels the hardware backbone that underpins both the burgeoning AI video startups and the sophisticated LLM architectures explored in the aforementioned papers. As Chinese firms retreat from domestic consumer markets, capital and talent are likely to flow toward U.S. AI ventures, intensifying the pressure on the labor market and echoing the displacement patterns observed after the original China‑offshoring wave. Simultaneously, the academic focus on calibration and graph reasoning reflects a broader industry imperative: before LLMs can be entrusted with critical functions—whether diagnosing disease or orchestrating complex logistical networks—they must demonstrate quantifiable reliability. This convergence of policy, capital, and research suggests a feedback loop where regulatory relief accelerates hardware availability, which in turn spurs cutting‑edge research, ultimately driving deeper market adoption and reshaping employment landscapes.\n\nOn the financial front, the deterministic market metrics paint a bullish tableau despite heightened volatility. The S&P 500 stands at 696.15 dollars, posting a daily return of 1.1 percent, with a volatility reading of 19.32 percent and a bullish trend. The Nasdaq, more tech‑heavy, is at 638.94 dollars, delivering a robust daily return of 1.98 percent, albeit with a higher volatility of 28.45 percent, yet it too remains on a bullish trajectory. Bitcoin continues its ascent at 45,416.25 dollars, registering a striking daily gain of 3.25 percent, though its volatility is pronounced at 89.2 percent, signaling a bullish but turbulent path. Gold, by contrast, has slipped to 335.09 dollars, down 1.19 percent for the day, with volatility at 28.48 percent and a bearish trend, reflecting investor risk‑off sentiment amid the broader market optimism.\n\nIn closing, Sir, the tapestry of today’s events offers both challenge and opportunity: a softened regulatory climate, pioneering AI research, and a market poised for growth. By aligning strategic investments with these emerging currents, you can position your ventures at the vanguard of the next technological renaissance. Let us seize the moment and turn insight into decisive action.",
   "domains": {
     "ai_research": [],
     "markets": [],
     "news_politics": [
       {
-        "id": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-        "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-        "summary": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and in January, but the prospects of a durable end to the conflict remain distant. Save Share Ukrainian President Volodymyr Zelenskyy said on Tuesday that he would be willing to step down if it meant ending the war with Russia, hours before US President Donald Trump claimed Zelenskyy did not want to end the conflict. Zelenskyy’s term in power was expected to end in 2024, but due to the country going under martial law amid the war, elections have not been held during wartime. However, the lack of an election has been cited by Ukraine’s critics — including Russia and Trump — to challenge the legitimacy of Zel...",
-        "source_name": "Al_Jazeera_Global",
-        "source_url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-        "published_at": "Wed, 16 Dec 2026 14:04:07 +0000",
+        "id": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+        "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+        "summary": "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.",
+        "source_name": "NYT_US_News",
+        "source_url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+        "published_at": "Thu, 17 Dec 2026 10:03:13 +0000",
         "entities": []
       },
       {
-        "id": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
-        "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
-        "summary": "Southwest Yemen’s new fortifications suggest a strategy to dominate a key sea route and even threaten vessels in the Indian Ocean. Save Share Yemen’s Houthis are digging tracks in areas surrounding the Bab al-Mandeb strait as the group consolidates a rapid advance against government forces that could tighten its hold over one of the world’s most important shipping lanes. Facing superior modern military capabilities, the armed group has resorted to tactics also deployed by Ukrainian forces against Russia, Hamas in Gaza and Hezbollah in southern Lebanon. Satellite imagery obtained by Al Jazeera shows new tracks carved across the coastal plains and into the hills of southwestern Yemen, in ar...",
-        "source_name": "Al_Jazeera_Global",
-        "source_url": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
-        "published_at": "Wed, 16 Dec 2026 14:25:59 +0000",
-        "entities": []
-      },
-      {
-        "id": "https://www.politico.com/news/2026/12/16/texas-2028-battleground-swing-state-poll-01213261",
-        "title": "Republicans’ newest 2028 problem: Texas",
-        "summary": "Democrats see an opening in Texas. A new poll suggests voters do, too.",
-        "source_name": "Politico_US",
-        "source_url": "https://www.politico.com/news/2026/12/16/texas-2028-battleground-swing-state-poll-01213261",
-        "published_at": "Wed, 16 Dec 2026 05:55:00 EST",
-        "entities": []
-      },
-      {
-        "id": "https://www.politico.com/video/2026/12/16/could-texas-swing-purple-2256156",
-        "title": "Could Texas swing purple?",
-        "summary": "Operational details restricted. Please consult the primary source for full intelligence.",
-        "source_name": "Politico_US",
-        "source_url": "https://www.politico.com/video/2026/12/16/could-texas-swing-purple-2256156",
-        "published_at": "Wed, 16 Dec 2026 05:45:00 EST",
-        "entities": []
-      },
-      {
-        "id": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
-        "title": "Erdogan says political will growing for Turkiye rejoining F-35 programme",
-        "summary": "Turkish President says Ankara has held talks with Indonesia over selling its Russian-made S-400 missile defence systems. Save Share Turkish President Recep Tayyip Erdogan says Ankara has held talks with Indonesia over selling its Russian-made S-400 missile defence systems and was in close consultations with Moscow on the issue. Turkiye’s possession of the S-400s has been a major obstacle to its efforts to rejoin the US F-35 programme. Washington has demanded that Ankara relinquish the systems before it can return to the programme. Speaking to reporters on a flight returning from the G20 summit in Florida, Erdogan said the political will for Turkiye’s return to the F-35 fighter jet program...",
-        "source_name": "Al_Jazeera_Global",
-        "source_url": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
-        "published_at": "Wed, 16 Dec 2026 14:16:44 +0000",
-        "entities": []
-      },
-      {
-        "id": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
-        "title": "Europe’s banks measure up to America’s better than you might think",
-        "summary": "Their Wall St envy is misplaced",
+        "id": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
+        "title": "How the Grinch stole China’s consumer spending",
+        "summary": "A crackdown on fun is hurting the economy",
         "source_name": "The_Economist",
-        "source_url": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
-        "published_at": "Tue, 15 Dec 2026 19:20:17 +0000",
+        "source_url": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
+        "published_at": "Wed, 16 Dec 2026 15:57:25 +0000",
         "entities": []
       },
       {
-        "id": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-        "title": "Bots have taken over the internet. The data confirms it",
-        "summary": "An annual report from Cloudflare shows that bot traffic now exceeds human traffic, and that AI training has overtaken search engines as the driving force behind this bot activity. The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That's the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s browsing history. Cloudflare operates one of the world’s largest content delivery networks, and its position between web users and websites gives the company a unique vantage point to survey ...",
+        "id": "https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold",
+        "title": "Indians are borrowing against their family gold",
+        "summary": "Operational details restricted. Please consult the primary source for full intelligence.",
+        "source_name": "The_Economist",
+        "source_url": "https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold",
+        "published_at": "Thu, 17 Dec 2026 09:35:00 +0000",
+        "entities": []
+      },
+      {
+        "id": "https://arxiv.org/abs/2612.25160",
+        "title": "Calibrating Agentic LLMs for Clinical Prediction",
+        "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their use in high-stakes medical settings, where well-calibrated risk estimates are essential for guiding...",
+        "source_name": "ArXiv_AI",
+        "source_url": "https://arxiv.org/abs/2612.25160",
+        "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "entities": []
+      },
+      {
+        "id": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+        "title": "These 10 charts show what changed in AI in 2026",
+        "summary": "AI is being used to solve the hardest math problems and even to improve itself—but it’s also turbocharging cyberattacks. It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US. AI is propping up the US economy and profoundly changing people’s lives, yet the public has very little say in how it’s governed. Little wonder, then, that this year also saw a backlash pick up speed. Here’s what happened in AI in 2026, as capt...",
         "source_name": "MIT_Tech_Review",
-        "source_url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-        "published_at": "Wed, 16 Dec 2026 14:00:00 +0000",
+        "source_url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+        "published_at": "Thu, 17 Dec 2026 09:40:09 +0000",
+        "entities": []
+      },
+      {
+        "id": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+        "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+        "summary": "Frank Langfitt Employees work in an office building in Midtown New York City, on January 26, 2021. Timothy A. Clary/AFP via Getty Images hide caption Bill Curtis spent three decades making furniture in North Carolina only to see his job go to China where workers earned a fraction of his pay. Curtis was devastated. NPR first talked to him almost 20 years ago. \"The first two or three weeks is a sense of guilt,\" he said in a 2007 interview from his home in Lenoir, once synonymous with furniture making. \"It takes a month to figure out: I didn't do anything wrong. It was — after that — a feeling of betrayal.\" Curtis returned to school to try to land a job at a new Google data center. But in a ...",
+        "source_name": "NPR_Top_Stories",
+        "source_url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+        "published_at": "Thu, 17 Dec 2026 05:00:00 -0500",
+        "entities": []
+      },
+      {
+        "id": "https://arxiv.org/abs/2612.25152",
+        "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+        "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks across a multi-agent system. However, the effectiveness of this divide-and-conquer strategy depends critically on graph partitioning and ta...",
+        "source_name": "ArXiv_AI",
+        "source_url": "https://arxiv.org/abs/2612.25152",
+        "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
         "entities": []
       },
       {
@@ -80,110 +80,113 @@
         "entities": []
       },
       {
-        "id": "https://www.politico.com/news/2026/12/16/poll-woman-president-2028-democrats-01213480",
-        "title": "Poll: Is America ready for a female president?",
-        "summary": "Just over half of U.S. adults say yes, according to a new POLITICO poll. But few women appear to be running for 2028.",
-        "source_name": "Politico_US",
-        "source_url": "https://www.politico.com/news/2026/12/16/poll-woman-president-2028-democrats-01213480",
-        "published_at": "Wed, 16 Dec 2026 05:00:00 EST",
-        "entities": []
-      },
-      {
-        "id": "https://arxiv.org/abs/2612.22966",
-        "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-        "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather...",
+        "id": "https://arxiv.org/abs/2612.25177",
+        "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+        "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math ability from a pre-trained model, producing a series of grade-level models that have shared architecture and pretraining. Across three downstream student-...",
         "source_name": "ArXiv_AI",
-        "source_url": "https://arxiv.org/abs/2612.22966",
-        "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.25177",
+        "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
         "entities": []
       },
       {
-        "id": "https://arxiv.org/abs/2612.22969",
-        "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-        "summary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefine...",
-        "source_name": "ArXiv_AI",
-        "source_url": "https://arxiv.org/abs/2612.22969",
-        "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+        "id": "yfinance_NVDA_2026-12-16",
+        "title": "Abnormal movement for NVDA: +3.41%",
+        "summary": "Oops, something went wrong The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for certain activity generated through this link. Prices displayed are informational. Nvidia combines 103% year-over-year revenue growth with a reported valuation near 7.3 times forward earnings. Investors are weighing that growth against slower AI infrastructure spending, tighter project financing, regulatory concerns, and an investigation involving CEO Jensen Huang. A planned $45 billion Anthropic data-center project was paused while its developer seeks financing, creat...",
+        "source_name": "Yahoo Finance Data",
+        "source_url": "https://finance.yahoo.com/quote/NVDA",
+        "published_at": "2026-12-16",
         "entities": []
       },
       {
-        "id": "https://arxiv.org/abs/2612.22981",
-        "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-        "summary": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verificatio...",
-        "source_name": "ArXiv_AI",
-        "source_url": "https://arxiv.org/abs/2612.22981",
-        "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
-        "entities": []
-      },
-      {
-        "id": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-        "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us Meta has launched its AI agent Muse in India, WhatsApp’s largest market with more than 500 million users, more than three months after its U.S. debut and just after cutting off rival AI agents, including Instinct and Twin, from the messaging platform. The agent will be availa...",
+        "id": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+        "title": "How Higgsfield built a fast-growing business around AI video",
+        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us Higgsfield, which makes AI tools that let creators and businesses produce professional-looking video, is one of the fastest-growing companies in the competitive AI startup sector. Earlier this month, the three-year-old company was reportedly preparing to close an extension to...",
         "source_name": "TechCrunch",
-        "source_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-        "published_at": "Wed, 16 Dec 2026 03:42:00 +0000",
+        "source_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+        "published_at": "Thu, 17 Dec 2026 04:53:24 +0000",
         "entities": []
       },
       {
-        "id": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-        "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us Adobe said today that it is rolling out a new setting in Creative Cloud apps like Lightroom and Photoshop to turn off all generative AI features. This comes after The New York Times asked freelance photographers to refrain from using the latest Adobe Photoshop version with AI...",
-        "source_name": "TechCrunch",
-        "source_url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-        "published_at": "Wed, 16 Dec 2026 14:00:00 +0000",
+        "id": "yfinance_BTC-USD_2026-12-17",
+        "title": "Abnormal movement for BTC-USD: +3.23%",
+        "summary": "Oops, something went wrong The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for certain activity generated through this link. Prices displayed are informational. The total market value of a cryptocurrency’s circulating supply. Market Cap = Current Price × Circulating Supply Fully-diluted value (FDV) is an estimate of a cryptocurrency’s Market Cap if the maximum supply were in circulation. FDV = Current Price × Max Supply The total value of a cryptocurrency traded across all exchanges in the past 24 hours. High volume suggests strong market activi...",
+        "source_name": "Yahoo Finance Data",
+        "source_url": "https://finance.yahoo.com/quote/BTC-USD",
+        "published_at": "2026-12-17",
         "entities": []
       },
       {
-        "id": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
-        "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us Posted: Vanta, a San Francisco startup whose software helps companies meet security and privacy standards, said today that it’s laying off 16% of its staff, despite hitting $400 million in annualized recurring revenue last week. Data from PitchBook shows the three-year-old co...",
+        "id": "yfinance_META_2026-12-16",
+        "title": "Abnormal movement for META: +3.07%",
+        "summary": "Oops, something went wrong The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for certain activity generated through this link. Prices displayed are informational. Meta is balancing expanding AI infrastructure with rising legal scrutiny and efforts to control computing costs. Early holiday data showed stronger online spending, improved ad conversion, and growing AI-assisted product discovery, while the company also reached its 2026 data-center capacity target ahead of schedule. Meta Platforms, Inc. engages in the development of products that enable...",
+        "source_name": "Yahoo Finance Data",
+        "source_url": "https://finance.yahoo.com/quote/META",
+        "published_at": "2026-12-16",
+        "entities": []
+      },
+      {
+        "id": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+        "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us Meta has announced new image and video generation capabilities for its popular consumer agent Muse. Founder and CEO Mark Zuckerberg revealed the update in a social media post Wednesday, unveiling two new AI models that make the newfound media-generating capabilities possible:...",
         "source_name": "TechCrunch",
-        "source_url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
-        "published_at": "Wed, 16 Dec 2026 06:45:18 +0000",
+        "source_url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+        "published_at": "Thu, 17 Dec 2026 01:09:22 +0000",
+        "entities": []
+      },
+      {
+        "id": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
+        "title": "Trump’s Justice Department Is Still Seeking Sensitive Voter Data From States",
+        "summary": "The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020 election had been “rigged” against him.",
+        "source_name": "NYT_US_News",
+        "source_url": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
+        "published_at": "Thu, 17 Dec 2026 10:04:24 +0000",
         "entities": []
       }
     ]
   },
   "connections": [
     {
-      "id": "insight_001",
+      "id": "insight_1",
       "item_ids": [
-        "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
-        "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+        "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+        "yfinance_NVDA_2026-12-16",
+        "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
       ],
-      "hypothesis": "Escalating geopolitical tensions in Eastern Europe and the Red Sea are accelerating a bot-driven information warfare surge, as actors deploy automated online activity to shape narratives and gather intelligence.",
+      "hypothesis": "Nvidia’s lobbying that softened U.S. export controls accelerated AI‑hardware supply, fueling a sharp rise in Nvidia’s stock and enabling fast‑growing AI video startups to scale rapidly.",
       "domains": [
         "geopolitics",
-        "tech"
+        "tech",
+        "finance"
       ],
       "confidence": 0.88
     },
     {
-      "id": "insight_002",
+      "id": "insight_2",
       "item_ids": [
-        "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-        "https://arxiv.org/abs/2612.22966"
+        "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
+        "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai"
       ],
-      "hypothesis": "The rapid proliferation of internet bots is a precursor to the deployment of sophisticated LLM‑driven multi‑agent systems in high‑value engineering domains, marking a shift from low‑level content generation to complex design automation.",
+      "hypothesis": "China’s crackdown on consumer spending contracts domestic demand, prompting firms to shift production and AI investment to the U.S., which heightens the risk of AI‑driven job displacement reminiscent of the earlier China‑offshoring shock.",
       "domains": [
-        "tech",
-        "science"
-      ],
-      "confidence": 0.91
-    },
-    {
-      "id": "insight_003",
-      "item_ids": [
-        "https://www.politico.com/news/2026/12/16/texas-2028-battleground-swing-state-poll-01213261",
-        "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
-      ],
-      "hypothesis": "Growing political uncertainty in the United States, exemplified by a potential Texas swing, is prompting tech firms to grant users greater control over AI features to mitigate backlash and retain consumer trust.",
-      "domains": [
-        "politics",
+        "geopolitics",
+        "labor",
         "tech"
       ],
-      "confidence": 0.84
+      "confidence": 0.81
+    },
+    {
+      "id": "insight_3",
+      "item_ids": [
+        "https://arxiv.org/abs/2612.25160",
+        "https://arxiv.org/abs/2612.25177"
+      ],
+      "hypothesis": "Concurrent research on LLM calibration for clinical risk and on math ability for education signals a sector‑wide shift toward quantifiable trustworthiness before deploying LLMs in high‑stakes domains.",
+      "domains": [
+        "tech",
+        "health",
+        "education"
+      ],
+      "confidence": 0.86
     }
   ]
 }
