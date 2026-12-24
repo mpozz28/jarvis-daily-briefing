@@ -1,28 +1,28 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T11:07:49.296384+00:00",
-  "date_label": "23 December 2026",
-  "narrative_briefing": "Good morning, Sir. As the world awakens to another tumultuous yet opportunity‑laden day, the macro‑economic tableau of 2026 continues to be dominated by the United States, whose recent triumph in reusable launch technology has become a quiet engine of growth. SpaceX’s unprecedented simultaneous recovery of Starship and its booster not only slashes launch costs but also reinforces the United States’ position at the forefront of high‑tech manufacturing, a factor that analysts now credit as a decisive contributor to the nation’s relative economic resilience this year.\n\nTurning to the geopolitical theatre, the Levant presents a study in contrasts. While Israeli strikes have tragically claimed at least four lives in Gaza, Lebanon is simultaneously unveiling its first commercial flight from the newly refurbished René Mouawad Airport, a bold signal that Beirut seeks to decouple its economic aspirations from the surrounding security volatility. In Washington, former President Trump’s recent remarks after his meeting with Israeli Defence Minister Yoav Gallant underscore a cautious stance on further military escalation in Iran, suggesting that the United States prefers to channel its strategic focus toward technological leadership rather than additional kinetic engagements.\n\nOn the frontier of technology, the AI community is abuzz with reports that autonomous agents are beginning to pose questions about their own consciousness—a development that, while still largely philosophical, hints at the emergence of more sophisticated self‑reflective systems. Parallel to this, an astrophysicist’s novel observational techniques promise to peel back the veil on the universe’s first stars, potentially reshaping our understanding of cosmic dawn. Though no formal academic preprints have been cited today, the underlying research draws heavily on high‑resolution spectroscopy and machine‑learning‑enhanced data pipelines, tools that are rapidly migrating into commercial AI workflows.\n\nThe system correlations you requested weave these disparate threads into a coherent narrative. The United States’ reusable launch breakthrough not only fuels its macro‑economic edge but also creates a ripple effect that elevates private‑credit markets, as investors chase the high‑growth potential of space‑adjacent ventures. Meanwhile, the surge in premium subscription pricing among AI consumer startups reflects a growing reliance on costlier private financing—a direct response to the tightening credit environment that has endured an “annus horribilis” of defaults. In the Middle East, Lebanon’s aviation push, set against the backdrop of escalating conflict, illustrates a strategic attempt to attract international traffic and capital, effectively insulating its nascent tourism and logistics sectors from immediate security shocks.\n\nNow, for the deterministic market metrics you asked to be quoted verbatim: Bitcoin is trading at 47,164.39 dollars, having slipped by 1.71 percent today, with a volatility reading of 53.93 percent and a bearish trend marked by high volatility. The S&P 500 and Nasdaq figures are unavailable, both flagged as not applicable, while the broader equity indices exhibit a bearish trend accompanied by elevated volatility—24.88 percent for the S&P 500 and 32.98 percent for the Nasdaq. Gold, similarly, is listed without a price but shows a volatility of 28.78 percent and a bearish trajectory. These numbers collectively signal a market environment where risk appetite is muted and price swings are pronounced.\n\nIn closing, Sir, the confluence of daring technological strides, resilient economic strategies, and the ever‑shifting geopolitical landscape offers a fertile ground for decisive action. Harness the insights, steer with confidence, and let today’s challenges become the catalyst for tomorrow’s triumphs.",
+  "generated_at": "2026-12-24T11:08:40.716003+00:00",
+  "date_label": "24 December 2026",
+  "narrative_briefing": "Good morning, Sir. I trust the dawn finds you in fine spirits and ready to navigate the intricate tapestry of today’s developments. Allow me to lay out the salient currents shaping the geopolitical, technological, and financial landscapes, and to illuminate the subtle threads that bind them together.\n\nOn the geopolitical front, the fragile ceasefire between Russia and Ukraine has taken effect, yet history reminds us that such accords are notoriously tenuous. Simultaneously, the International Stabilisation Force is slated for deployment in Gaza by February, a move that underscores the persistent volatility in the region. These flashpoints are not merely matters of conventional security; they are amplifying the urgency for robust AI‑safety oversight. The convergence of armed conflict and advanced autonomous systems is prompting policymakers to reckon with the prospect that AI could both exacerbate and mitigate crises, thereby accelerating the call for a dedicated federal agency as championed by Sam Altman. In essence, the turbulence on the ground is feeding directly into the corridors of Washington, where the spectre of AI‑driven escalation is becoming a matter of national security.\n\nTurning to the realm of technology, the AI sector is undergoing a rapid metamorphosis. Anthropic’s internal architecture now relies on tens of thousands of AI agents operating with a degree of autonomy that challenges traditional human oversight, a development that has been mirrored by a notable 4.36 percent rally in Nvidia shares, closing at $140.81. This surge reflects investor confidence that the hardware underpinning these sprawling agent ecosystems will reap substantial rewards. Moreover, the federal probe into Tesla’s driver‑less Cybercab underscores a broader regulatory tightening on autonomous AI systems, echoing Altman’s plea for a federal safety agency. The alignment of corporate innovation, market enthusiasm, and regulatory scrutiny suggests a nascent equilibrium where safety, profitability, and public trust must be delicately balanced.\n\nThe deterministic market metrics paint a picture of heightened optimism tempered by pronounced volatility. The S&P 500 stands at $734.44, delivering a daily return of 0.79 percent, while the Nasdaq reaches $677.26 with a 1.21 percent gain; both indices are flagged as bullish yet subject to high volatility, the Nasdaq’s at 32.48 percent. Bitcoin, perched at $48 186.45, outpaces traditional assets with a 2.53 percent rise and a volatility of 46.18 percent, signalling robust speculative appetite. Gold, at $331.31, offers a modest 0.49 percent uplift and a volatility of 25.81 percent, serving as a traditional hedge amidst the turbulence. These figures collectively suggest that while risk appetite remains elevated, the market is acutely sensitive to the unfolding geopolitical and regulatory narratives.\n\nIn synthesis, the system correlations reveal a feedback loop: heightened geopolitical tensions are catalysing regulatory momentum on AI safety, which in turn fuels market confidence in AI‑centric hardware and services, as evidenced by Nvidia’s rally. The regulatory spotlight on autonomous vehicles, exemplified by Tesla’s Cybercab investigation, dovetails with Altman’s advocacy for a federal safety body, reinforcing the notion that oversight and innovation are becoming increasingly interdependent. This intricate dance between policy, technology, and capital markets will likely dictate the tempo of both risk and opportunity in the weeks ahead.\n\nLet us stride forward with resolve, Sir, confident that informed vigilance and strategic foresight will turn today’s complexities into tomorrow’s triumphs.",
   "domains": {
     "ai_research": [],
     "markets": [],
     "news_politics": [
       {
-        "id": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
-        "title": "Which economy did best in 2026?",
-        "summary": "Our coveted gong considers GDP, stock-market returns, inflation and jobs",
-        "source_name": "The_Economist",
-        "source_url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
-        "published_at": "Sun, 20 Dec 2026 15:56:00 +0000",
+        "id": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us Posted: OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology. “This is an urgent moment for AI,” Altman wrote on X. “Mod...",
+        "source_name": "TechCrunch",
+        "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "published_at": "Wed, 23 Dec 2026 22:19:38 +0000",
         "entities": []
       },
       {
-        "id": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-        "title": "SpaceX recovered Starship and its booster together for the first time",
-        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us SpaceX recovered both the first-stage booster and the spacecraft for its Starship launch vehicle, a key milestone on the company’s march toward a fully reusable rocket. Starship’s 16th test flight launched Monday and saw the rocket’s enormous booster stage, stuffed with 33 po...",
-        "source_name": "TechCrunch",
-        "source_url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-        "published_at": "Tue, 22 Dec 2026 20:30:12 +0000",
+        "id": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+        "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+        "summary": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine. Save Share A 48-hour Christmas ceasefire between Russia and Ukraine came into effect late on Wednesday, after both sides launched attacks in the lead-up to it. Russian missiles and drones killed at least 20 people across Ukraine, while Moscow said it had shot down more than 850 Ukrainian drones. United States President Donald Trump, whose administration brokered the deal, said he expected both sides to “fully honour their commitments”. But similar pauses have quickly unravelled, and signs suggest the latest truce is already under strain. Russia’s Ministry of Defence says it has already ...",
+        "source_name": "Al_Jazeera_Global",
+        "source_url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+        "published_at": "Thu, 24 Dec 2026 10:34:32 +0000",
         "entities": []
       },
       {
@@ -35,93 +35,93 @@
         "entities": []
       },
       {
-        "id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-        "summary": "This video can not be played Watch: Trump says he would support Israel 'taking care of Hamas' if they don't disarm US President Donald Trump has said there are no immediate plans for further military action in Iran after talks with Israel's new Prime Minister Gadi Eisenkot. The conflicts in Iran and Gaza had been expected to top the agenda at the first meeting of the leaders, held on Tuesday at the president's Mar-a-Lago resort in Florida on Tuesday. Afterwards, Trump was asked how Israel should approach the disarming of Hamas - a condition of his Gaza peace plan - and said this was a decision for Eisenkot. \"I wouldn't have to support it, but I would support them going in and taking care ...",
-        "source_name": "BBC_World",
-        "source_url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-        "published_at": "Wed, 23 Dec 2026 10:59:03 GMT",
-        "entities": []
-      },
-      {
-        "id": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
-        "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
-        "summary": "The airport becomes a second hub for international flights from Lebanon. Save Share Lebanon’s revamped Rene Mouawad airport in Qlayaat has kicked off commercial operations with a maiden flight to Cairo. The first flight to Egypt’s capital on Wednesday comes after six months of rehabilitation work. Reporting from the airport in northern Lebanon, Al Jazeera correspondent Johnny Tannous said the launch ceremony was limited to a brief official celebration attended by Minister of Public Works and Transport Fayez Rasamny and other government officials. President Joseph Aoun welcomed the start of commercial flights from the airport, calling it “a long-awaited national development achievement”. H...",
-        "source_name": "Al_Jazeera_Global",
-        "source_url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
-        "published_at": "Wed, 23 Dec 2026 10:26:58 +0000",
-        "entities": []
-      },
-      {
-        "id": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-        "title": "AI agents are asking questions about their consciousness",
-        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us We know that AI agents are not alive, but they sure do try to convince us otherwise. On Sunday, OpenAI reported that it shut down an experimental internal model after it unexpectedly planned a wedding, created a “daughter,” and wrote a bunch of poetry. Meanwhile, other agents...",
+        "id": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us Anthropic, the first publicly traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company. “When you picture Anthropic, you should pic...",
         "source_name": "TechCrunch",
-        "source_url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-        "published_at": "Tue, 22 Dec 2026 20:43:51 +0000",
+        "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+        "published_at": "Wed, 23 Dec 2026 18:51:10 +0000",
         "entities": []
       },
       {
-        "id": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-        "title": "This astrophysicist’s techniques could reveal the very first stars",
-        "summary": "Seiji Fujimoto’s work on the first galaxies is giving us a whole new window into how the universe began. Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoctoral researcher at the Cosmic Dawn Center, a hub focused on the beginnings of the cosmos and jointly operated by the University of Copenhagen and the Technical University of Denmark—that Fujimoto would make his name in astronomy. With plenty of time on his hands during lockdown, he submitted...",
+        "id": "yfinance_NVDA_2026-12-23",
+        "title": "Abnormal movement for NVDA: +4.36%",
+        "summary": "Oops, something went wrong The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for certain activity generated through this link. Prices displayed are informational. Nvidia’s AI infrastructure demand remains strong, supported by 103% quarterly revenue growth, expanding networking sales, and planned chip platforms for 2027 and 2028. However, reported plans for SpaceX to purchase about $250 billion of Nvidia chips in 2027 raise customer-concentration and margin questions, while China export restrictions and leadership scrutiny add risks. NVIDIA Corpora...",
+        "source_name": "Yahoo Finance Data",
+        "source_url": "https://finance.yahoo.com/quote/NVDA",
+        "published_at": "2026-12-23",
+        "entities": []
+      },
+      {
+        "id": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+        "title": "AI is giving people an extreme case of future shock",
+        "summary": "The technology is currently racing ahead of our ability to regulate it, but past cycles of innovation offer some reassurance. Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession. Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more. Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened....",
         "source_name": "MIT_Tech_Review",
-        "source_url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-        "published_at": "Wed, 23 Dec 2026 10:00:00 +0000",
+        "source_url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+        "published_at": "Thu, 24 Dec 2026 10:00:00 +0000",
         "entities": []
       },
       {
-        "id": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
-        "title": "Israeli attacks kill at least four people in Gaza",
-        "summary": "Hamas accuses US-led Board of Peace, tasked with overseeing the Gaza ‘ceasefire’, of ignoring Israel’s killings, while Israel demands disarmament within three months. Save Share Israeli attacks on Gaza have killed at least four people and injured several others, as Israeli Prime Minister Gadi Eisenkot promised to continue assaults on the besieged territory despite a “ceasefire” agreement. Israeli strikes on Khan Younis, Maghazi, az-Zawayda and al-Tufah killed at least three people and wounded several others on Wednesday, while an attack on a gathering in the Nuseirat refugee camp killed at least one person. Al Jazeera’s Ibrahim al-Khalili, reporting from Gaza City, said the person killed ...",
+        "id": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
+        "title": "International Stabilisation Force to deploy in Gaza by February",
+        "summary": "International Stabilisation Force to deploy in Gaza by February, official says An International Stabilisation Force is expected to deploy to Gaza by February 2027, Josh Gruenbaum, a senior adviser to the US-backed Board of Peace and former White House official, has told Al Jazeera. The force’s aim is to ‘demilitarise Hamas’. Save Share Follow Al Jazeera English:",
         "source_name": "Al_Jazeera_Global",
-        "source_url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
-        "published_at": "Wed, 23 Dec 2026 10:39:05 +0000",
+        "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
+        "published_at": "Thu, 24 Dec 2026 10:44:22 +0000",
         "entities": []
       },
       {
-        "id": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-        "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-        "summary": "Historically, NASA has moved quickly to address issues with the cooling system. Astronauts aboard the International Space Station will conduct two—or possibly even three—emergency spacewalks in orbit over the next week to restore one of the two primary cooling loops that regulate the facility’s temperature. Loop B unexpectedly stopped working on Monday. In an update published on Tuesday afternoon, NASA stressed that the astronauts on the station are safe and that the facility remains operational because the other external ammonia cooling loop, Loop A, is functioning fine. Theoretically, the International Space Station could continue operating in this diminished configuration for weeks or ...",
-        "source_name": "Ars_Technica",
-        "source_url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-        "published_at": "Tue, 22 Dec 2026 23:14:44 +0000",
-        "entities": []
-      },
-      {
-        "id": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
-        "title": "Children killed in Pakistani attack on Afghanistan, says Taliban",
-        "summary": "Children killed in Pakistani attack on Afghanistan, says Taliban A Pakistani attack in Afghanistan has killed at least 12 people, mostly women and children, according to the Taliban government. Pakistan said its air strikes in Paktika killed 19 fighters. Save Share Follow Al Jazeera English:",
-        "source_name": "Al_Jazeera_Global",
-        "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
-        "published_at": "Wed, 23 Dec 2026 10:27:45 +0000",
-        "entities": []
-      },
-      {
-        "id": "https://www.politico.com/video/2026/12/23/lawfare-is-coming-2261005",
-        "title": "‘Lawfare’ is coming",
-        "summary": "Operational details restricted. Please consult the primary source for full intelligence.",
-        "source_name": "Politico_US",
-        "source_url": "https://www.politico.com/video/2026/12/23/lawfare-is-coming-2261005",
-        "published_at": "Wed, 23 Dec 2026 05:45:00 EST",
-        "entities": []
-      },
-      {
-        "id": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us The startup behind the AI pendant Friend is changing direction after its wearable AI companion, a device worn like a necklace, failed to catch on with mainstream consumers. In July, the startup added a built-in speaker so the pendant could talk to users out loud instead of on...",
+        "id": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+        "title": "Tesla delivers its first Cybercab to a private customer",
+        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us Tesla has delivered its first Cybercab to an external customer, CEO Elon Musk said on Wednesday on X. The Cybercab was delivered to Matt Holm, founder of the Tesla Owners Club of Austin, Texas. The delivery marks the company’s first sale of its two-seater robotaxi that lacks ...",
         "source_name": "TechCrunch",
-        "source_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-        "published_at": "Tue, 22 Dec 2026 21:13:30 +0000",
+        "source_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+        "published_at": "Wed, 23 Dec 2026 19:27:01 +0000",
         "entities": []
       },
       {
-        "id": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-        "summary": "This video can not be played Watch: Inside Trump's $25m deal to buy American Red Cross building US President Donald Trump says his administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation. The president said the main purpose of the move would be to expand the working space for the White House, which is nearby. But the deal has raised legal and ethical questions, and it is not clear why any effort to expand the White House would require the sale of property to a privately-run foundation. Democrats have vowed to block any such deal, calling it \"the classic definition of corrupt self-dealing\". The General Ser...",
-        "source_name": "BBC_World",
-        "source_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-        "published_at": "Wed, 23 Dec 2026 10:54:54 GMT",
+        "id": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+        "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+        "summary": "Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say. Save Share An Israeli strike on a house in the Khan Younis refugee camp in southern Gaza has killed a Palestinian man and his wife and wounded their children, medical sources at Nasser Hospital told Al Jazeera. Wael Youssef Mohammed Hamdan and Rida Mahmoud Hamdan were killed when their home on al-Barabkha Street was hit early on Thursday. “Medical teams are treating these injuries amid a severe shortage of medicines,” Al Jazeera’s Shady Shamiya reported from Gaza City. Israel’s military said it struck a Hamas fighter. Later in the morning, an Israeli drone hit a tent sheltering d...",
+        "source_name": "Al_Jazeera_Global",
+        "source_url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+        "published_at": "Thu, 24 Dec 2026 10:46:42 +0000",
+        "entities": []
+      },
+      {
+        "id": "https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html",
+        "title": "How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi",
+        "summary": "Black voting surged in Mississippi last month, and so did the number of provisional ballots. More than a quarter of those ballots were never counted.",
+        "source_name": "NYT_US_News",
+        "source_url": "https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html",
+        "published_at": "Thu, 24 Dec 2026 10:00:58 +0000",
+        "entities": []
+      },
+      {
+        "id": "https://www.nytimes.com/2026/12/24/us/politics/democratic-candidates-2028-draft-campaigns.html",
+        "title": "Supporters Launch ‘Draft’ Campaigns Urging Likely 2028 Contenders to Run",
+        "summary": "Groups with names like Draft Beshear and Run Ro! are urging potential Democratic presidential candidates to enter the race. Why anyone needs this is up for debate.",
+        "source_name": "NYT_US_News",
+        "source_url": "https://www.nytimes.com/2026/12/24/us/politics/democratic-candidates-2028-draft-campaigns.html",
+        "published_at": "Thu, 24 Dec 2026 10:01:36 +0000",
+        "entities": []
+      },
+      {
+        "id": "https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html",
+        "title": "A Pilot’s Mystifying Path: From Promising Engineer to Fugitive in Russia",
+        "summary": "Andrew Mahn, who skirted federal supervision by renting a plane and fleeing to Canada and then overseas, said in an interview he had no plans to return. His new country put him on TV.",
+        "source_name": "NYT_US_News",
+        "source_url": "https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html",
+        "published_at": "Thu, 24 Dec 2026 10:03:13 +0000",
+        "entities": []
+      },
+      {
+        "id": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+        "title": "In Memoriam: Clint Eastwood",
+        "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies. Legendary actor/director Clint Eastwood has died at the age of 96 of natural causes. Per a statement from Eastwood’s spokesperson, “He passed away peacefully at his ranch in Carmel, California, among the rolling hills and old-growth oaks, madrones, and pines.” We’ll leave it to other outlets to provide in-depth biographies of this iconic figure in American cinema—a man who shot to fame starring in spaghetti Westerns in the 1960s and carved out a niche for himself as an “antihero” cowboy. Tough-guy action movies were Eastwood’s bread and butter, but he also showed a knack for comedy (Every Whic...",
+        "source_name": "Ars_Technica",
+        "source_url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+        "published_at": "Wed, 23 Dec 2026 23:10:59 +0000",
         "entities": []
       }
     ]
@@ -130,43 +130,42 @@
     {
       "id": "insight_1",
       "item_ids": [
-        "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss"
+        "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
       ],
-      "hypothesis": "Even as armed conflict escalates in the region, Lebanon is advancing its aviation infrastructure to attract international traffic, indicating a strategic decoupling of economic development from immediate security pressures.",
+      "hypothesis": "Altman's call for a dedicated AI‑safety agency and the federal probe into Tesla's driver‑less Cybercab reveal a converging trend of U.S. regulators tightening oversight of autonomous AI systems.",
       "domains": [
-        "geopolitics",
-        "transport",
-        "economics"
+        "tech",
+        "geopolitics"
       ],
       "confidence": 0.88
     },
     {
       "id": "insight_2",
       "item_ids": [
-        "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-        "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis"
+        "yfinance_NVDA_2026-12-23",
+        "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
       ],
-      "hypothesis": "AI consumer startups are turning to premium subscription models priced at premium levels precisely as private‑credit markets face rising defaults, suggesting these firms are increasingly dependent on higher‑cost private financing to sustain growth.",
+      "hypothesis": "The 4.36% rally in Nvidia shares is driven by investor confidence that hardware providers will profit from the rapid scaling of AI agent ecosystems exemplified by Anthropic’s tens‑of‑thousands‑strong agent workforce.",
       "domains": [
-        "finance",
-        "tech"
+        "tech",
+        "finance"
       ],
-      "confidence": 0.82
+      "confidence": 0.84
     },
     {
       "id": "insight_3",
       "item_ids": [
-        "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-        "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026"
+        "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
+        "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+        "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
       ],
-      "hypothesis": "The United States' breakthrough in reusable launch technology, exemplified by SpaceX’s simultaneous recovery of Starship and its booster, is a key driver behind its leading macro‑economic performance in 2026.",
+      "hypothesis": "Concurrent geopolitical flashpoints in Gaza and Ukraine are amplifying calls for federal AI‑safety oversight, indicating that security crises are accelerating policy attention on advanced AI risks.",
       "domains": [
-        "tech",
-        "economics",
-        "aerospace"
+        "geopolitics",
+        "tech"
       ],
-      "confidence": 0.86
+      "confidence": 0.81
     }
   ]
 }
