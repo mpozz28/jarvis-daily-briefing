@@ -1,169 +1,180 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T11:30:29.160510+00:00",
-  "date_label": "30 December 2026",
-  "narrative_briefing": "Good morning, Sir. As the first light filters through the city’s glass towers, the world outside is already humming with the restless cadence of change, and I have distilled the most consequential currents into a briefing worthy of your strategic foresight.\n\nOn the macro‑political front, the aftermath of a tumultuous election year continues to reverberate across the Atlantic and beyond. While the United States engages in daily diplomatic exchanges with Cuba—a development sparked by recent strikes and underscored by President Trump’s remarks—the broader geopolitical tableau hints at a subtle recalibration of influence in the Western Hemisphere. Simultaneously, the climate report for 2026 paints a stark dichotomy: record‑high temperatures in the tropics juxtaposed with unprecedented cold snaps in the north, a pattern that not only threatens agricultural stability but also fuels regulatory pressure on carbon‑intensive industries. The confluence of diplomatic overtures and climate volatility suggests that policymakers will be juggling both soft power and hard environmental imperatives in the weeks ahead.\n\nTurning to the labour market, the surge of AI‑generated résumés has paradoxically nudged recruiters back toward the old‑school art of human‑centric sourcing. This regression is not a step backward but a strategic pivot, as firms recognise that algorithmic noise can obscure genuine talent. In tandem, the emergence of hyper‑specialised roles such as “neural‑implant trainer” signals the birth of a hybrid talent ecosystem where human expertise and machine augmentation co‑evolve. The implication for talent acquisition is clear: you will need to cultivate pipelines that blend traditional networking with deep technical fluency, lest you miss the next wave of cognitive‑enhancement specialists.\n\nIn the technology arena, two narratives intersect with unsettling symmetry. First, Google has disclosed that a sophisticated Christmas‑time hack exfiltrated cutting‑edge AI code, exposing a glaring security‑confidence gap within the sector. While external actors exploit these breakthroughs, internal leadership appears to be tempering public optimism, a dual pressure that could reshape investment appetites and regulatory scrutiny. Second, XPeng’s bold proclamation that its humanoid robots may out‑profit its automotive division underscores a strategic shift toward robotics as a climate‑friendly growth engine. By positioning autonomous machines as low‑emission alternatives to traditional manufacturing, XPeng is not merely diversifying revenue; it is aligning its corporate trajectory with the very environmental challenges highlighted in the 2026 climate report.\n\nThe deterministic market metrics you requested paint a sobering picture of equity sentiment. The S&P 500 sits at 736.27 dollars, registering a daily return of minus 0.31 percent, with volatility perched at 23.03 percent and a bearish trend amplified by high volatility. The Nasdaq mirrors this unease at 674.72 dollars, down 0.58 percent on the day, volatility soaring to 29.14 percent, and likewise flagged as bearish. Bitcoin, ever the contrarian, climbs to 48 865.1 dollars, up 1.73 percent, though its volatility remains lofty at 43.82 percent, indicating a bullish yet turbulent trajectory. Gold, the perennial safe haven, has slipped to 324.24 dollars, down 1.45 percent, volatility at 25.75 percent, and a bearish outlook. These figures collectively suggest that risk‑averse capital is seeking refuge, while speculative assets continue to dance on the edge of volatility—a landscape that rewards agility and disciplined exposure management.\n\nIn sum, Sir, the tapestry of today’s developments weaves together geopolitical nuance, climate urgency, a re‑humanising talent market, heightened cyber‑security concerns, and a bold pivot toward robotics as a sustainable growth vector—all underpinned by a market environment that favours the nimble. Harness these insights, steer with confidence, and let the challenges of the day become the catalysts for tomorrow’s triumphs.",
+  "generated_at": "2026-12-31T11:53:07.922494+00:00",
+  "date_label": "31 December 2026",
+  "narrative_briefing": "Good morning, Sir. As the first light filters through the office blinds, allow me to lay before you a meticulously curated briefing that weaves together the threads of today’s most consequential developments, their underlying interdependencies, and the market pulse that will shape our strategic horizon.\n\nThe geothermal sector is poised to become a cornerstone of the global energy transition, with a projected inflection point in 2027 that promises to reconfigure the architecture of electrical grids. By tapping the Earth’s innate heat, nations can diversify away from intermittent renewables, thereby enhancing grid stability and reducing reliance on fossil‑fuel baseload. Simultaneously, Copenhagen’s ambitious blueprint for clean maritime fuels underscores a coordinated push toward low‑carbon logistics, targeting a fleet‑wide shift that will dovetail with the geothermal rollout. Together, these initiatives signal a synchronized global migration toward a more resilient, diversified low‑carbon infrastructure, a development that will reverberate through both power markets and international trade routes.\n\nChina’s modest tax reform, while ostensibly a fiscal housekeeping exercise, betrays a deeper reluctance to wield fiscal stimulus with boldness. This cautious stance is prompting capital to migrate toward jurisdictions where policy predictability is more assured, a dynamic that has underpinned the outperformance of Eastern European equities throughout 2026. Investors, wary of Beijing’s fiscal reticence, are recalibrating their risk matrices, seeking environments where governmental resolve translates into clearer growth trajectories. The resultant capital flows are reshaping regional market hierarchies and reinforcing the narrative that fiscal courage—or its absence—can be a decisive market catalyst.\n\nIn the realm of digital security, the catalog of high‑profile cyberattacks that have unfolded over the past year is eroding confidence in the integrity of financial platforms. The heightened threat landscape is not merely a technical concern; it is a catalyst for regulatory scrutiny, particularly aimed at prediction markets such as Kalshi. As participants question the fairness and resilience of these venues, the sector may confront tighter oversight and a demand for more robust safeguards. This confluence of cyber risk and market fairness concerns could precipitate a re‑evaluation of how digital assets are traded and regulated, with implications for both institutional and retail participants.\n\nTurning to the hard numbers that define today’s market complexion, the S&P 500 stands at 729.61 $, registering a daily return of minus 0.9 % and a volatility reading of 23.46 %, firmly entrenched in a bearish trend marked by high volatility. The Nasdaq mirrors this sentiment at 669.63 $, down 0.75 % on the day, with an even steeper volatility of 29.43 % and a similarly bearish trajectory. Bitcoin, however, offers a contrasting narrative, perched at 51 023.94 $, up 2.17 % and exhibiting a bullish trend despite a pronounced volatility of 45.91 %. Gold, the perennial safe haven, is trading at 322.23 $, slipping 0.62 % with a volatility of 22.42 %, also entrenched in a bearish pattern. These metrics collectively paint a picture of heightened market turbulence, where risk‑on assets like Bitcoin are carving out pockets of optimism amidst broader equity weakness.\n\nIn sum, Sir, the convergence of accelerated low‑carbon infrastructure investments, fiscal prudence in the world’s second‑largest economy, and an escalating cyber threat environment is reshaping the strategic landscape across energy, finance, and technology. By discerning these interlinked currents, we can position ourselves not merely to weather the volatility but to capitalize on the emergent opportunities that lie ahead. Let us stride forward with resolve, turning today’s complexities into tomorrow’s triumphs.",
   "domains": {
     "ai_research": [],
     "markets": [],
     "news_politics": [
       {
-        "id": "https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027",
-        "title": "Will the stock market crash at last in 2027?",
-        "summary": "Not necessarily. But growth in profits looks unsustainably hot",
-        "source_name": "The_Economist",
-        "source_url": "https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027",
-        "published_at": "Tue, 29 Dec 2026 17:53:05 +0000",
-        "entities": []
-      },
-      {
-        "id": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us Chinese electric vehicle maker XPeng is betting that humanoid robots will be bigger than its car business — and sooner than some might expect. XPeng founder and CEO He Xiaopeng told TechCrunch in an exclusive interview that he expects the company’s humanoid robotics business ...",
+        "id": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+        "title": "Geothermal promises to start reshaping the grid in 2027",
+        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us Geothermal energy has made tremendous strides in the last year, with startups drilling deeper into the earth, tapping ever hotter rocks in the quest for clean, 24/7 power. The coming year is shaping up to be a breakout one for geothermal. It’s not an overstatement to say the ...",
         "source_name": "TechCrunch",
-        "source_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-        "published_at": "Tue, 29 Dec 2026 20:15:00 +0000",
+        "source_url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+        "published_at": "Wed, 30 Dec 2026 16:45:00 +0000",
         "entities": []
       },
       {
-        "id": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
-        "title": "Here are the climate highs and lows of 2026",
-        "summary": "Our reporters consider the good news and bad news in energy and climate tech this year. Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts.But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in many countries. On the other hand, a heat wave devastated Europe, a collapsing Himalayan glacier likely triggered flash floods that killed thousands in Nepal, and the war in Iran sent energy markets reeling. Global temperatur...",
+        "id": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+        "title": "How Copenhagen charts a path forward for clean shipping",
+        "summary": "In the port city, fleet transition expert Utkarsh Dubey reflects on recent progress and the work ahead. Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions. Waves spray up the sides of the banana-yellow electric ferry as it zips over Copenhagen’s inner harbor. Utkarsh Dubey sits across from me, watching a smattering of small vessels pass as he lays out a vision for how ports like this one must evolve in the age of climate ch...",
         "source_name": "MIT_Tech_Review",
-        "source_url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
-        "published_at": "Wed, 30 Dec 2026 10:00:00 +0000",
+        "source_url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+        "published_at": "Thu, 31 Dec 2026 10:00:00 +0000",
         "entities": []
       },
       {
-        "id": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-        "title": "Job titles of the future: Neural implant trainer",
-        "summary": "Nicholas Card spent 84 sessions teaching an algorithm to translate signals from Casey Harrell’s brain into speech. One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no longer carry out so that algorithms could translate them into words on a computer display. By the afternoon, after some early bugs in the system had been addressed, Harrell’s words were appearing immediately as he tried to say ...",
-        "source_name": "MIT_Tech_Review",
-        "source_url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-        "published_at": "Wed, 30 Dec 2026 10:00:00 +0000",
-        "entities": []
-      },
-      {
-        "id": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
-        "title": "AI is making recruiters return to old talent-hunting ways",
-        "summary": "Bot-generated CVs are eroding the value of digital applications",
+        "id": "https://www.economist.com/finance-and-economics/2026/12/30/chinas-modest-tax-reform-reveals-a-worrying-lack-of-fiscal-courage",
+        "title": "China’s modest tax reform reveals a worrying lack of fiscal courage",
+        "summary": "Local governments need a new source of revenue",
         "source_name": "The_Economist",
-        "source_url": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
-        "published_at": "Mon, 28 Dec 2026 18:44:36 +0000",
+        "source_url": "https://www.economist.com/finance-and-economics/2026/12/30/chinas-modest-tax-reform-reveals-a-worrying-lack-of-fiscal-courage",
+        "published_at": "Wed, 30 Dec 2026 11:17:39 +0000",
         "entities": []
       },
       {
-        "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-        "title": "Google says cutting-edge AI code stolen in Christmas hack",
-        "summary": "Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas. The tech giant says a hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 Hydrogen and its most advanced model Gemini 4 Carbon. Google says it is working with the Federal Bureau of Investigation (FBI) to \"investigate the incident and identify the attacker\". The FBI declined to comment. The latest breach adds to a recent wave of cyber-attacks around the world that have been linked to the rise of sophisticated new AI systems that can carry out huge hacking campa...",
-        "source_name": "BBC_World",
-        "source_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-        "published_at": "Wed, 30 Dec 2026 10:47:35 GMT",
-        "entities": []
-      },
-      {
-        "id": "https://www.nytimes.com/2026/12/30/us/elections/what-happened-year.html",
-        "title": "What Just Happened? Wrapping Up a Pivotal Election Year.",
-        "summary": "As 2026 comes to a close, a look at the key factors that handed Democrats control of both chambers of Congress.",
-        "source_name": "NYT_US_News",
-        "source_url": "https://www.nytimes.com/2026/12/30/us/elections/what-happened-year.html",
-        "published_at": "Wed, 30 Dec 2026 10:01:07 +0000",
-        "entities": []
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-        "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-        "summary": "This video can not be played Watch: Trump says Secretary of State Marco Rubio having 'extremely good talks' with Cuba Donald Trump has said the US is communicating regularly with Cuban officials, two days after American strikes on the island which have drawn fierce international criticism. Trump said Secretary of State Marco Rubio was discussing US terms with Cuban figures, without giving details. He said Rubio was holding \"extremely good talks\" on a \"daily basis, an hourly basis\", but warned US patience was not unlimited. \"We want to see a free Cuba,\" Trump said, adding it is \"going to happen â hopefully quickly\". \"If it's not quickly, it doesn't matter. It's going to happen.\" At an em...",
-        "source_name": "BBC_World",
-        "source_url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "Wed, 30 Dec 2026 07:34:28 GMT",
-        "entities": []
-      },
-      {
-        "id": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us The New York Times reported Tuesday on private remarks that Alexandr Wang, Meta’s 29-year-old chief AI officer, made to startup founders this past summer at an event hosted by the investment firm Greenoaks, and they differ pretty dramatically from what his employer has been s...",
+        "id": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+        "title": "The worst hacks, breaches, and cyberattacks of 2026",
+        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us Are we alright? Is anyone alright? After a bruising year in cybersecurity, not even the cybersecurity leaders are OK. Thanks to a massive uptick in cyberattacks, 2026 has made clear that cyber is no longer a background concern. Today, security is front and center of many conv...",
         "source_name": "TechCrunch",
-        "source_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-        "published_at": "Wed, 30 Dec 2026 00:02:26 +0000",
+        "source_url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+        "published_at": "Wed, 30 Dec 2026 17:05:00 +0000",
         "entities": []
       },
       {
-        "id": "https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congress.html",
-        "title": "After Senate Win, Adam Hamilton Prepares for Swearing-In and Says He Aims to Unite Americans",
-        "summary": "The Kansas Democrat and megachurch pastor elected to represent his conservative state is among the fresh faces bringing a new perspective to Capitol Hill.",
-        "source_name": "NYT_US_News",
-        "source_url": "https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congress.html",
-        "published_at": "Wed, 30 Dec 2026 10:01:53 +0000",
+        "id": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026",
+        "title": "Which stock markets did best in 2026?",
+        "summary": "Eastern European bourses were at the head of the field",
+        "source_name": "The_Economist",
+        "source_url": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026",
+        "published_at": "Wed, 30 Dec 2026 11:20:53 +0000",
         "entities": []
       },
       {
-        "id": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
-        "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
-        "summary": "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”",
-        "source_name": "NYT_US_News",
-        "source_url": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
-        "published_at": "Wed, 30 Dec 2026 10:03:19 +0000",
-        "entities": []
-      },
-      {
-        "id": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us Here at TechCrunch, we’re obsessed with the business of tech and with finding the original and interesting stories that give readers insight into this world. That means writing about founders and startups, as well as former upstarts that have turned into giants (ahem, Meta). ...",
+        "id": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+        "title": "Is Kalshi stacked against the little guy?",
+        "summary": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Transportation Venture Staff Events Startup Battlefield StrictlyVC Newsletters Podcasts Videos Partner Content TechCrunch Brand Studio Contact Us The messaging of prediction market Kalshi has been simple from the start. It’s a place to trade, not gamble, and unlike sportsbooks, it doesn’t ban winners. But a new Wall Street Journal investigation, one that notes Kalshi is now worth more than the three largest publicly tr...",
         "source_name": "TechCrunch",
-        "source_url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-        "published_at": "Tue, 29 Dec 2026 23:23:56 +0000",
+        "source_url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+        "published_at": "Wed, 30 Dec 2026 18:49:46 +0000",
         "entities": []
       },
       {
-        "id": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-        "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-        "summary": "South Korea has tightened its decades-old adoption processes after allegations of widespread malpractices Once known as the world's largest \"baby exporter\", South Korea is on course to end the year without sending a single child for adoption overseas, a health ministry official told the BBC - a first in more than 70 years. Following the Korean War in the 1950s, South Korea was one of the world's poorest countries with an estimated 100,000 orphaned and displaced children. The government then began an overseas adoption program, handled by private agencies, that saw some 170,000 children sent to adoptive families - with many ending up in the US. But in recent years, the scheme has come under...",
-        "source_name": "BBC_World",
-        "source_url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-        "published_at": "Wed, 30 Dec 2026 08:25:19 GMT",
+        "id": "https://www.nytimes.com/2026/12/31/us/california-apples-made-martinellis-fizz-now-the-market-has-gone-flat.html",
+        "title": "California Apples Made Martinelli’s Fizz. Now the Market Has Gone Flat.",
+        "summary": "Newtown Pippins and other apples grown in California’s Pajaro Valley helped Martinelli’s establish its signature juice flavor. But growers are struggling to keep up with better orchards out of state.",
+        "source_name": "NYT_US_News",
+        "source_url": "https://www.nytimes.com/2026/12/31/us/california-apples-made-martinellis-fizz-now-the-market-has-gone-flat.html",
+        "published_at": "Thu, 31 Dec 2026 10:00:40 +0000",
+        "entities": []
+      },
+      {
+        "id": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
+        "title": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
+        "summary": "New POLITICO Poll results reveal a challenge for Democratic presidential candidates seeking to stand out in a crowded primary without alienating large swaths of the primary electorate.",
+        "source_name": "Politico_US",
+        "source_url": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
+        "published_at": "Thu, 31 Dec 2026 09:00:09 EST",
+        "entities": []
+      },
+      {
+        "id": "https://www.economist.com/finance-and-economics/2026/12/30/in-praise-of-pessimistic-newspapers",
+        "title": "In praise of pessimistic newspapers",
+        "summary": "Why do the media report more bad news than good?",
+        "source_name": "The_Economist",
+        "source_url": "https://www.economist.com/finance-and-economics/2026/12/30/in-praise-of-pessimistic-newspapers",
+        "published_at": "Wed, 30 Dec 2026 11:23:28 +0000",
+        "entities": []
+      },
+      {
+        "id": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+        "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+        "summary": "By The Associated Press A view of GG Sheikh village in the mountainous Gurez Valley in Indian controlled Kashmir, Sept. 16, 2026. Ishtiyaq Rasool/AP hide caption SRINAGAR, India — At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday. Jitendra Singh, the minister of science and technology and earth sciences, told reporters that recovering the bodies had proved challenging due to bad weather conditions. Kashmir Chief Minister Omar Abdullah said the avalanche struck GG Sheikh village in the mountainous Gurez Valley following days of heavy snowfall in the Himalayan region. Abdullah's office did not say when th...",
+        "source_name": "NPR_Top_Stories",
+        "source_url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+        "published_at": "Thu, 31 Dec 2026 06:13:35 -0500",
+        "entities": []
+      },
+      {
+        "id": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
+        "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
+        "summary": "By Kevin Whitehead We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther. NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR. Sponsor Message Become an NPR sponsor",
+        "source_name": "NPR_Top_Stories",
+        "source_url": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
+        "published_at": "Thu, 31 Dec 2026 05:00:00 -0500",
+        "entities": []
+      },
+      {
+        "id": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
+        "title": "In a Washington Suburb, an End to a War Over Décor",
+        "summary": "Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.",
+        "source_name": "NYT_US_News",
+        "source_url": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
+        "published_at": "Thu, 31 Dec 2026 10:00:10 +0000",
+        "entities": []
+      },
+      {
+        "id": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
+        "title": "4 tiny tweaks to help you get back into an old hobby",
+        "summary": "By Malaka Gharib , Marielle Segarra Flirting with the idea of restarting an old hobby? Maybe you want to pick up piano again. Or finally finish a marathon. Or get back into a good habit, like staying hydrated or eating healthier. Try these small-but-mighty, science-backed tips. They can help you move past distractions, negativity and fear of failure — so you can finally hit that target you've been aiming for. 👉 This advice comes from Life Kit's Guide to Trying Again. It's a four-week newsletter series dedicated to helping you get back to a hobby you loved — but had to quit — because life got in the way. Sign up for the 4-week newsletter series here. So you want to bake the perfect loaf of...",
+        "source_name": "NPR_Top_Stories",
+        "source_url": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
+        "published_at": "Thu, 31 Dec 2026 05:00:00 -0500",
+        "entities": []
+      },
+      {
+        "id": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+        "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+        "summary": "“Dozens of people spontaneously combust each year; it’s just not widely reported.” We are staunch This is Spinal Tap fans here at Ars Technica, so naturally we are familiar with the band’s infamous “drummer curse.” One of Spinal Tap’s drummers perished in a “bizarre gardening accident”; another choked on vomit, and not necessarily his own; a third burst into flames mid-concert during a jazz and blues festival, leaving just “a green globule” behind; and a fourth blew up onstage in the film’s final concert scene. But does the Grim Reaper really single out heavy metal drummers more than other band members? Inquiring minds need to know—like the inquiring minds of Keith Pennington (Metropolita...",
+        "source_name": "Ars_Technica",
+        "source_url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+        "published_at": "Wed, 30 Dec 2026 21:07:58 +0000",
         "entities": []
       }
     ]
   },
   "connections": [
     {
-      "id": "insight_ai_talent_001",
+      "id": "insight_1",
       "item_ids": [
-        "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
-        "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
+        "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+        "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
       ],
-      "hypothesis": "The rise of AI‑generated résumés is prompting recruiters to revert to traditional, human‑centric sourcing while simultaneously spawning ultra‑specialised roles like neural‑implant trainers, signalling a macro‑trend toward hybrid human‑AI talent ecosystems.",
+      "hypothesis": "Accelerating investments in geothermal power and clean maritime fuels reflect a coordinated global shift toward diversified low‑carbon infrastructure that will reshape both electricity grids and international shipping by 2027.",
       "domains": [
-        "tech",
-        "labor"
+        "energy",
+        "transport",
+        "climate"
       ],
       "confidence": 0.88
     },
     {
-      "id": "insight_ai_cyber_002",
+      "id": "insight_2",
       "item_ids": [
-        "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-        "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+        "https://www.economist.com/finance-and-economics/2026/12/30/chinas-modest-tax-reform-reveals-a-worrying-lack-of-fiscal-courage",
+        "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026"
       ],
-      "hypothesis": "Accelerating AI capabilities are generating a dual pressure on tech giants: external actors exploit cutting‑edge AI code in high‑profile hacks, while internal leaders privately temper public optimism, indicating an industry‑wide security‑confidence gap.",
+      "hypothesis": "China's cautious fiscal policy is prompting investors to seek more predictable revenue environments, contributing to the outperformance of Eastern European stock markets in 2026.",
       "domains": [
-        "cybersecurity",
-        "tech"
+        "economics",
+        "finance",
+        "geopolitics"
       ],
-      "confidence": 0.9
+      "confidence": 0.82
     },
     {
-      "id": "insight_robotics_climate_003",
+      "id": "insight_3",
       "item_ids": [
-        "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-        "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/"
+        "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+        "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
       ],
-      "hypothesis": "XPeng’s bet that humanoid robots will out‑profit its car division reflects a broader 2026 narrative where breakthrough robotics are being positioned as climate‑friendly growth engines to offset environmental setbacks.",
+      "hypothesis": "The surge in high‑profile cyberattacks is eroding confidence in digital financial platforms, intensifying scrutiny over the fairness of prediction markets like Kalshi.",
       "domains": [
-        "climate",
-        "tech",
-        "economics"
+        "cybersecurity",
+        "finance",
+        "tech"
       ],
       "confidence": 0.86
     }
